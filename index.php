@@ -6,6 +6,20 @@
     <title>Document</title>
 </head>
 <body>
-    <?php echo "Hola mundo. Hoy es jueves" ?>
+    
+    <?php 
+        echo "Hola mundo. Hoy es jueves<br>";#<br> salto de linea
+        echo "segunda linea";
+    ?>
+
+
+
+
+
+
+
+
+
+
 </body>
 </html>
