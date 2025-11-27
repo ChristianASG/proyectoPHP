@@ -9,7 +9,7 @@
     
     <?php 
         echo "Hola mundo. Hoy es jueves<br>";#<br> salto de linea
-        echo "segunda linea";
+        echo "segunda linea";//comentario
     ?>
 
 
