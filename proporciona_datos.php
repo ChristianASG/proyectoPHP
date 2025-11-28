@@ -1,7 +1,8 @@
 <?php
 
 function dameDatos () {
-    echo "este es el mensaje del interior de la funcion<br>";
+    $nombre="Christian";
+    echo "este es el mensaje de $nombre de la funcion<br>";
 }
 
 ?>
